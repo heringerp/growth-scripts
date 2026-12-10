@@ -3,6 +3,7 @@
 import argparse
 import logging
 import sys
+import gzip
 from collections import Counter, defaultdict
 
 
@@ -34,7 +35,8 @@ def main():
 
     cli_call = " ".join(sys.argv)
     allele_counts = defaultdict(int)
-    with open(args.filename, 'r') as variants_file:
+    opener = gzip.open if args.filename.endswith('.gz') else open
+    with opener(args.filename, 'rt') as variants_file:
         for line in variants_file:
             line = line.strip()
 
