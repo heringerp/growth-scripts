@@ -1,0 +1,8 @@
+[project]
+name = "growth-scripts"
+version = "0.1.0"
+dependencies = ["numpy", "scipy"]
+
+[project.scripts]
+hist2growth = "hist2growth:main"
+vcf2hist = "vcf2hist:main"

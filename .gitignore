@@ -1,0 +1,14 @@
+*.egg
+*.egg-info/
+.Python
+.eggs/
+.installed.cfg
+MANIFEST
+build/
+develop-eggs/
+dist/
+eggs/
+share/python-wheels/
+var/
+wheels/
+__pycache__/
